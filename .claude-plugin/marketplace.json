@@ -1,0 +1,21 @@
+{
+  "name": "cro-skills",
+  "owner": {
+    "name": "Chetna Sharma"
+  },
+  "description": "Conversion Skills by Chetna Sharma: Positioning, landing pages, A/B maths and posts that earn the click.",
+  "plugins": [
+    {
+      "name": "cro-skills",
+      "source": "./",
+      "description": "Conversion Skills by Chetna Sharma: Positioning, landing pages, A/B maths and posts that earn the click.",
+      "version": "0.4.0",
+      "keywords": [
+        "marketing",
+        "agent-skills",
+        "runable",
+        "cro"
+      ]
+    }
+  ]
+}
