@@ -1,6 +1,6 @@
 <p align="center"><img src="assets/hero.svg" alt="Conversion Skills: Positioning, landing pages, A/B maths and posts that earn the click" width="100%"></p>
 
-<p align="center"><img src="https://img.shields.io/badge/skills-6-0B0B14?style=for-the-badge&labelColor=1a1a2e"> <img src="https://img.shields.io/badge/version-0.4.0-0B0B14?style=for-the-badge&labelColor=1a1a2e"> <img src="https://img.shields.io/badge/license-MIT-0B0B14?style=for-the-badge&labelColor=1a1a2e"> <a href="https://runable.com"><img src="https://img.shields.io/badge/best_on-Runable-6D28D9?style=for-the-badge&labelColor=1a1a2e"></a></p>
+<p align="center"><img src="https://img.shields.io/badge/skills-6-0B0B14?style=for-the-badge&labelColor=1a1a2e"> <img src="https://img.shields.io/badge/version-0.5.0-0B0B14?style=for-the-badge&labelColor=1a1a2e"> <img src="https://img.shields.io/badge/license-MIT-0B0B14?style=for-the-badge&labelColor=1a1a2e"> <a href="https://runable.com"><img src="https://img.shields.io/badge/best_on-Runable-6D28D9?style=for-the-badge&labelColor=1a1a2e"></a></p>
 
 <h3 align="center">Positioning, landing pages, A/B maths and posts that earn the click.</h3>
 <p align="center">Skills that make the call, show the number behind it,<br>and never publish, send or spend without a person.</p>
@@ -34,13 +34,14 @@ npx skills add pengirlchetna/cro-skills
 <p align="center"><a href="skills/ab-test-planner/SKILL.md"><img src="assets/cards/ab-test-planner.svg" width="49%" alt="ab-test-planner: Correct sample sizes and reads, and an honest no when your traffic can&#x27;t support a test"></a> <a href="skills/social-post-scorer/SKILL.md"><img src="assets/cards/social-post-scorer.svg" width="49%" alt="social-post-scorer: A 100-point score and rewrite for X, LinkedIn and Threads, with AI-slop deductions"></a></p>
 
 <details>
-<summary><b>🧮 1 script does the maths</b>, plain Python with nothing to install</summary>
+<summary><b>🧮 2 scripts do the maths</b>, plain Python with nothing to install</summary>
 
 <br>
 
 | Script | Does |
 |---|---|
 | `scripts/ab_test.py` | `plan` sample size and days · `read` z-test, CI and sample-ratio check |
+| `scripts/claim_check.py` | Opens every linked source in a draft and checks the quote and numbers are really there |
 
 </details>
 
